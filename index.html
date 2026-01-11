@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Siddhesh Patil - Full Stack Developer & UI/UX Enthusiast. Explore my portfolio and connect with me.">
+    <meta name="author" content="Siddhesh Patil">
+    <meta name="keywords" content="Siddhesh Patil, Developer, Portfolio, Full Stack, Web Developer">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Siddhesh Patil | Developer Portfolio">
+    <meta property="og:description" content="Full Stack Developer | UI/UX Enthusiast | Problem Solver">
+    <meta property="og:image" content="assests/profile.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assests/profile.png">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Siddhesh Patil | Portfolio</title>
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Main Container -->
+    <main class="app-container">
+        <div class="container">
+            <!-- ========== HERO SECTION ========== -->
+            <header class="hero-section">
+                <div class="hero-content">
+                    <div class="avatar-container">
+                        <img src="assests/profile.png" alt="Siddhesh Patil" class="avatar" />
+                        <div class="avatar-ring"></div>
+                    </div>
+                    
+                    <div id="hero-info" class="hero-info">
+                        <!-- Dynamically rendered -->
+                    </div>
+
+                    <div class="cta-buttons">
+                        <button id="copy-link-btn" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i>
+                            View on GitHub
+                        </button>
+                        <a href="#" id="resume-btn" class="btn btn-secondary">
+                            <i class="fas fa-download"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Status Badge -->
+            <div id="status-badge" class="status-badge">
+                <!-- Dynamically rendered -->
+            </div>
+
+            <!-- ========== ABOUT SECTION ========== -->
+            <section id="about-section" class="content-section">
+                <!-- Dynamically rendered -->
+            </section>
+
+            <!-- ========== SKILLS SECTION ========== -->
+            <section id="skills-section" class="content-section">
+                <!-- Dynamically rendered -->
+            </section>
+
+            <!-- ========== SOCIAL LINKS SECTION ========== -->
+            <section id="links-section" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-globe"></i>
+                        Let's Connect
+                    </h2>
+                    <p class="section-subtitle">Find me on social platforms and let's collaborate</p>
+                </div>
+                <nav id="links-container" class="links-grid" aria-label="Social links">
+                    <!-- Dynamically rendered -->
+                </nav>
+            </section>
+
+            <!-- ========== FOOTER ========== -->
+            <footer class="footer">
+                <p class="footer-text">Crafted with <i class="fas fa-heart"></i> by <a href="https://github.com/siddhesh940/ProfileHub" target="_blank" rel="noopener noreferrer" class="footer-link">Siddhesh Patil</a></p>
+                <p class="footer-year">© 2026</p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Link copied!</span>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

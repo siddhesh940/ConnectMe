@@ -1,0 +1,70 @@
+{
+  "about": {
+    "description": "I'm a developer who loves building clean, user-friendly digital experiences. Currently exploring modern web technologies and creating projects that solve real problems. With experience in full-stack development, I focus on creating scalable, maintainable solutions.",
+    "title": "About Me"
+  },
+  "profile": {
+    "availability": "Available for projects",
+    "avatar": "assests/profile.png",
+    "bio": "I craft beautiful, performant web experiences. Passionate about clean code, user-centered design, and solving complex problems.",
+    "location": "India",
+    "name": "Siddhesh Patil",
+    "profileUrl": "https://github.com/siddhesh940/ProfileHub",
+    "resumeUrl": "Siddhesh Patil Resume.pdf",
+    "status": "active",
+    "tagline": "Full Stack Developer & UI/UX Enthusiast"
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Python",
+    "Supabase",
+    "Git",
+    "Linux",
+    "VS Code",
+    "UI/UX Design",
+    "Problem Solving"
+  ],
+  "socialLinks": [
+    {
+      "description": "Check out my projects",
+      "icon": "fab fa-github",
+      "id": "github",
+      "title": "GitHub",
+      "url": "https://github.com/siddhesh940"
+    },
+    {
+      "description": "Let's connect professionally",
+      "icon": "fab fa-linkedin",
+      "id": "linkedin",
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/siddhesh-patil-268b96311/"
+    },
+    {
+      "description": "Follow my thoughts",
+      "icon": "fab fa-twitter",
+      "id": "twitter",
+      "title": "Twitter / X",
+      "url": "https://twitter.com/pa12818"
+    },
+    {
+      "description": "Behind the scenes",
+      "icon": "fab fa-instagram",
+      "id": "instagram",
+      "title": "Instagram",
+      "url": "https://www.instagram.com/siddhu_patil_30"
+    },
+    {
+      "description": "Stay in touch",
+      "icon": "fab fa-facebook",
+      "id": "facebook",
+      "title": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=100030005556724"
+    }
+  ],
+  "theme": {
+    "defaultMode": "dark"
+  }
+}
